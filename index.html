@@ -5,20 +5,23 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
 .wrap{max-width:980px;margin:0 auto;padding:32px 20px 64px}h1{font-size:29px;margin:0 0 6px}
 .sub{color:var(--muted);margin:0 0 24px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 18px}
+.card.plain{background:none;border:0;border-radius:0;padding:0}
+.kpi{background:#fff}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
 .kpi b{display:block;font-size:24px;line-height:1.2}.kpi span{color:var(--muted);font-size:13px}
 h2{font-size:19px;margin:0 0 12px}table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:13px}
 td.n{font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc)}.muted{color:var(--muted)}
-.note{border-right:4px solid var(--acc);background:#f2f8f6;padding:12px 14px;border-radius:8px;color:#20463c}
+.note{background:#f2f8f6;padding:12px 14px;border:1px solid #cfe2db;border-radius:8px;color:#20463c}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 ul.dl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 ul.dl a{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;color:var(--acc);text-decoration:none;background:var(--bg)}
 footer{color:var(--muted);font-size:13px;margin-top:24px}
-</style></head><body><div class="wrap">
+</style></head><body><main class="wrap">
 <h1>لوحة مبيعات سنة كاملة - مثال شغال</h1>
 <p class="sub">ملف مبيعات فيه 1,800 طلب على 12 شهر، واللوحة دي مبنية منه مباشرة: كل رقم تحت محسوب من الملف، مش مكتوب بالإيد.</p>
-<div class="card"><div class="grid">
+<div class="card plain"><div class="grid">
 <div class="kpi"><b>657k</b><span>إيراد السنة (جنيه)</span></div>
 <div class="kpi"><b>1,800</b><span>طلب</span></div>
 <div class="kpi"><b>365</b><span>متوسط الطلب (جنيه)</span></div>
@@ -26,7 +29,7 @@ footer{color:var(--muted);font-size:13px;margin-top:24px}
 </div></div>
 <div class="card"><h2>الإيراد بالشهر</h2><svg viewBox='0 0 760 220' width='100%' height='220'><rect x='6.0' y='51.5' width='51.3' height='150.5' rx='3' fill='#0b6b53'></rect><text x='31.7' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>01</text><rect x='69.3' y='79.1' width='51.3' height='122.9' rx='3' fill='#0b6b53'></rect><text x='95.0' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>02</text><rect x='132.7' y='50.1' width='51.3' height='151.9' rx='3' fill='#0b6b53'></rect><text x='158.3' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>03</text><rect x='196.0' y='39.3' width='51.3' height='162.7' rx='3' fill='#0b6b53'></rect><text x='221.7' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>04</text><rect x='259.3' y='46.6' width='51.3' height='155.4' rx='3' fill='#0b6b53'></rect><text x='285.0' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>05</text><rect x='322.7' y='49.1' width='51.3' height='152.9' rx='3' fill='#0b6b53'></rect><text x='348.3' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>06</text><rect x='386.0' y='12.0' width='51.3' height='190.0' rx='3' fill='#0b6b53'></rect><text x='411.7' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>07</text><text x='411.7' y='8.0' font-size='10' fill='#0b6b53' text-anchor='middle'>66k</text><rect x='449.3' y='23.8' width='51.3' height='178.2' rx='3' fill='#0b6b53'></rect><text x='475.0' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>08</text><rect x='512.7' y='53.1' width='51.3' height='148.9' rx='3' fill='#0b6b53'></rect><text x='538.3' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>09</text><rect x='576.0' y='53.3' width='51.3' height='148.7' rx='3' fill='#0b6b53'></rect><text x='601.7' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>10</text><rect x='639.3' y='23.4' width='51.3' height='178.6' rx='3' fill='#0b6b53'></rect><text x='665.0' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>11</text><rect x='702.7' y='45.9' width='51.3' height='156.1' rx='3' fill='#0b6b53'></rect><text x='728.3' y='216' font-size='10' fill='#5b6b7c' text-anchor='middle'>12</text></svg>
 <p class="muted">أعلى شهر 2026-07 بـ 65.8k، وأقل شهر 2026-02 بـ 42.5k. الفرق بينهم 1.5 أضعاف، وده أول حاجة بتتسأل في أي اجتماع.</p></div>
-<div class="card"><h2>القنوات</h2><table><thead><tr><th>القناة</th><th>إيراد</th><th>النسبة</th><th></th></tr></thead><tbody><tr><td>متجر إلكتروني</td><td class='n'>371k</td><td class='muted'>56.5%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:56.5%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr><tr><td>واتساب</td><td class='n'>198k</td><td class='muted'>30.2%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:30.2%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr><tr><td>فرع</td><td class='n'>88k</td><td class='muted'>13.4%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:13.4%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr></tbody></table>
+<div class="card"><h2>القنوات</h2><table><thead><tr><th>القناة</th><th>إيراد</th><th>النسبة</th><th><span class="sr-only">الحصة</span></th></tr></thead><tbody><tr><td>متجر إلكتروني</td><td class='n'>371k</td><td class='muted'>56.5%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:56.5%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr><tr><td>واتساب</td><td class='n'>198k</td><td class='muted'>30.2%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:30.2%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr><tr><td>فرع</td><td class='n'>88k</td><td class='muted'>13.4%</td><td><div style='background:#eef4f2;border-radius:6px'><div style='width:13.4%;background:#0b6b53;height:8px;border-radius:6px'></div></div></td></tr></tbody></table>
 <p class="muted">أكبر مدينة: القاهرة بـ 139k.</p></div>
 <div class="card"><h2>أكتر 5 منتجات</h2><table><thead><tr><th>المنتج</th><th>قطع</th><th>إيراد</th></tr></thead><tbody><tr><td>سماعة بلوتوث</td><td class='n'>322</td><td class='n'>283.6k</td></tr><tr><td>شاحن سريع</td><td class='n'>699</td><td class='n'>169.8k</td></tr><tr><td>باور بانك</td><td class='n'>199</td><td class='n'>127.3k</td></tr><tr><td>كيبل USB-C</td><td class='n'>829</td><td class='n'>64.5k</td></tr><tr><td>حافظة موبايل</td><td class='n'>267</td><td class='n'>11.7k</td></tr></tbody></table></div>
 <div class="card"><h2>الملفات</h2><ul class="dl">
@@ -35,4 +38,4 @@ footer{color:var(--muted);font-size:13px;margin-top:24px}
 </ul>
 <p class="note">اللوحة بتتحدث من الملف نفسه بأمر واحد، فمش بتبقى قديمة من أول شهر. وكل رقم هنا له نفس القيمة في الملف، فأي حد يقدر يراجعه.</p></div>
 <footer>ديمو من the5vs. البيانات مولدة للعرض ومفيش أي بيانات عميل حقيقي فيها. الأرقام مخرجة من تشغيل الكود على الملف.</footer>
-</div></body></html>
+</main></body></html>
